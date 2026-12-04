@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "全球财经早报 · 2026-12-04"
-date: 2026-12-04 06:24:20 +0900
+date: 2026-12-04 19:58:35 +0900
 categories: daily
 ---
 
@@ -9,40 +9,40 @@ categories: daily
 
 ## BBC Business
 
+- [OECD upgrades UK growth outlook but  says inflation risks remain](https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss)
+- [The biggest revelations of Jensen Huang's week in Washington](https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss)
+- [Bitcoin hits two-year low over AI encryption fears](https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss)
 - [Jensen Huang says AI chips were smuggled into China in bruising Senate hearing](https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss)
+- [From spending limits to wacky gifts: What makes a good Secret Santa present?](https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss)
+- [Why people see totally different social media comments](https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss)
+- [Number of billionaires hits record high, banking giant says](https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss)
+- [Who are the winners and losers from the Scottish Budget?](https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss)
 - [Electricity grid operator boss resigns as government backs fresh leadership](https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss)
 - [Petrol prices fall 16p in November in biggest monthly drop on record](https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss)
-- [Tech companies issue urgent call for advanced security over AI threat](https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss)
-- [Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker](https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss)
-- ['It used to be against my morals': The young defence entrepreneurs](https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss)
-- [China seeks to regulate relationships between humans and robots](https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss)
-- [Made in Chelsea's Jamie Laing: It took me a long time to gain credibility](https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss)
-- [Huang's Nvidia comeback sends troubling message to women, tech leaders say](https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss)
-- [What we've learned and what we still don't know as Jensen Huang appears for public hearing](https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss)
 
 ## CNBC Top News
 
-- [AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'](https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html)
+- [The big November jobs report will be released Friday. Here's what to expect](https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html)
+- [‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing](https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html)
 - [Trump says he received phone call from Warsh ahead of Fed meeting](https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html)
-- [Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC](https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html)
-- [Trump signs permit reform law to speed energy projects, streamline environmental reviews](https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html)
-- [Robot soldier startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan](https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html)
-- [Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch](https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html)
-- [AI shopping agents surge in popularity, but Black Friday sales were largely a dud](https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html)
-- [Buffett's best advice for most individual investors](https://www.cnbc.com/2026/12/03/buffetts-best-advice-for-most-individual-investors.html)
-- [What will happen to Warren Buffett’s $158 billion fortune?](https://www.cnbc.com/2026/12/03/what-will-happen-to-warren-buffetts-158-billion-fortune.html)
-- [Regulator wants to rein in prediction markets' incentive programs, marketing practices](https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html)
+- [Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX](https://www.cnbc.com/2026/12/03/tesla-sa.html)
+- [U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait](https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html)
+- [Moody's downgrades Nike on prolonged turnaround, weak cash flow](https://www.cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html)
+- [Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan](https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html)
+- [Indonesia discovers over $200 billion in rare earth reserves, Prabowo says](https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html)
+- [Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’](https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html)
+- [AI, quantum computing and encryption security explained](https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html)
 
 ## MarketWatch
 
-- [How Warren Buffett’s stock-selection strategy can live forever](https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd?mod=mw_rss_topstories)
-- [Should you worry about AI cracking the encryption on your bank account? Here’s what to know.](https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04?mod=mw_rss_topstories)
-- [Big Tech’s encryption warning is rattling crypto markets. Here’s what needs to happen before bitcoin gets back to $60,000.](https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories)
-- [Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is.](https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories)
-- [They lined up at 3:45 a.m. for the  Jensen Huang hearing. ‘We’re here to watch Jensen get raked over the coals.’](https://www.marketwatch.com/story/they-lined-up-at-3-45-a-m-for-the-jensen-huang-hearing-were-here-to-watch-jensen-get-raked-over-the-coals-291e7211?mod=mw_rss_topstories)
-- [‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?](https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories)
+- [Escaping mold, humidity and toxic metals: 6 celebrities  talk about moving to save their health](https://www.marketwatch.com/story/escaping-mold-humidity-and-toxic-metals-6-celebrities-talk-about-moving-to-save-their-health-2ba814bf?mod=mw_rss_topstories)
+- [Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor](https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories)
+- [Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut](https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories)
+- [‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?](https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories)
 - [Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.](https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories)
-- [My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?](https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories)
-- [How to invest your retirement account like Warren Buffett](https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469?mod=mw_rss_topstories)
-- [Anthropic shares reach a new high as cybersecurity fears spike](https://www.marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1?mod=mw_rss_topstories)
+- [Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.](https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories)
+- [Tesla’s annual meeting covers everything under the sun — except what investors care about most](https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories)
+- [‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.](https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories)
+- [I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?](https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories)
+- [GameStop is auctioning off ‘the most important videogame collection in history’ — and critics are angry](https://www.marketwatch.com/story/gamestop-is-auctioning-off-the-most-important-videogame-collection-in-history-and-critics-are-angry-e4ffabf0?mod=mw_rss_topstories)
 
