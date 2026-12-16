@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "全球财经早报 · 2026-12-16"
-date: 2026-12-16 00:57:37 +0900
+date: 2026-12-16 18:44:13 +0900
 categories: daily
 ---
 
@@ -9,40 +9,40 @@ categories: daily
 
 ## BBC Business
 
+- [Government to propose £150 fee on all households to fund BBC](https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss)
+- [The key questions US Commerce Secretary Lutnick could face over Nvidia scandal](https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss)
+- [Tesco plans grocery deliveries by drone](https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss)
+- [Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal](https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss)
+- [Will the Nvidia scandal help rival chip makers?](https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss)
+- [UK inflation rate remains at 3.6%](https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss)
 - [Sainsbury's hit by data breach as spate of cyber incidents continues](https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss)
 - [Millions of drivers face possible payment delays after car finance compensation scheme axed](https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss)
 - [Pay growth fails to outstrip price rises for first time in more than three years](https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss)
-- [Tesla's self-driving system approved for whole of EU](https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss)
 - [Meet the supermarket bargain hunters doing Christmas dinner for under £20](https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss)
-- [Will the Nvidia scandal help rival chip makers?](https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss)
-- [Water firms to cut bills by £209m over poor performance, Ofwat says](https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss)
-- [Car finance compensation scheme axed - how does it affect you?](https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss)
-- [UK electric vehicle sales target to be cut by government](https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss)
-- [Billionaire Warren Buffett leaves millions for longtime employees](https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss)
 
 ## CNBC Top News
 
-- [Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%](https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html)
-- [The economy isn't doing Main Street many favors](https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html)
-- [Santoli: How the stock market lost its mojo instead of getting a normal year-end bid](https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html)
-- [GM promotes product chief Anderson, president Reuss amid Barra succession speculation](https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html)
-- [Principal 401(k) customers can transact again after nearly two weeks of disruptions](https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html)
-- [OpenAI's Altman, Brockman try to shape DC's AI regulation push](https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html)
+- [Nvidia’s Huang admitted to affairs with more foreign nationals, sources say](https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html)
+- [Trump tells Xi U.S. is willing to export more chips to China, Xinhua says](https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html)
+- [‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not](https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html)
+- [Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand](https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html)
+- [Japan exports growth in November sharply misses estimates, imports overshoot expectations](https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html)
+- [Border Patrol agent charged with murder of Alex Pretti in Minneapolis](https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html)
+- [Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs](https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html)
 - [AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million](https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html)
-- [Apple starts shipping first U.S.-made Mac minis from Houston](https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html)
-- [Property Play: Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses](https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html)
-- [Read the email threatening to end the Lakers' TV deal](https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html)
+- [People from all walks of life are using AI more than ever before, CNBC survey finds](https://www.cnbc.com/2026/12/15/ai-usage-survey.html)
+- [H&R Block to pay $5 million in refunds in free tax filing settlement](https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html)
 
 ## MarketWatch
 
+- [Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.](https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories)
+- [My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?](https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories)
+- [‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?](https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories)
+- [Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will](https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories)
+- [Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’](https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories)
+- [‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?](https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories)
+- [Warren Buffett’s will: Radical transparency or TMI?](https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories)
 - [Principal Financial’s 401(k) plans are back online following cybersecurity outage](https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories)
-- [Broadcom’s stock is this analyst’s top chip pick as Anthropic and OpenAI spend enormous amounts](https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories)
-- [Why Oracle’s earnings beat could bring good news for the AI trade](https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories)
-- [Nvidia reportedly gives Amazon extra time to pay billions for chips — testing the AI boom](https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813?mod=mw_rss_topstories)
-- [A new Social Security proposal would raise taxes — but also benefits for the ‘most vulnerable’](https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories)
-- [How ‘Magic: The Gathering’ went from a niche card game to a $600 million franchise](https://www.marketwatch.com/story/how-magic-the-gathering-went-from-a-niche-card-game-to-a-600-million-franchise-81e8b603?mod=mw_rss_topstories)
-- [They landed jobs in one of the worst markets for new grads in years. Here’s how they did it.](https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d?mod=mw_rss_topstories)
-- [AI boom adds to stubborn U.S. inflation, wholesale-price report shows](https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories)
-- [My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.](https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories)
-- [Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.](https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories)
+- [Rand Paul’s new proposal: No Social Security for the children of rich people](https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories)
+- [Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger](https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories)
 
